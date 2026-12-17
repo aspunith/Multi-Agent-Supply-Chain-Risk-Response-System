@@ -1,5 +1,4 @@
 # Python 3.11+ (validated on 3.13.5)
-# Pinned for reproducibility (Avathon AI Intelligence Challenge — Track A / S1)
 
 # --- Orchestration & LLM ---
 langgraph==0.2.60
