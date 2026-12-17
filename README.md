@@ -1,7 +1,5 @@
 # Multi-Agent Supply Chain Risk & Response System
 
-**Avathon AI Intelligence Challenge — Track A (Agentic / Multi-Agent AI) × Scenario S1 (Supply Chain)**
-
 Autonomous agents that **sense** supplier disruption, **re-forecast** affected SKUs,
 **prescribe** a constrained replenishment plan, and **escalate** high-impact actions to a
 human before execution.
